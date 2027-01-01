@@ -1,5 +1,6 @@
 import React from 'react';
 import { useTranslation } from '../context/LanguageContext';
+import { Icon } from './Icons';
 
 export function Faq() {
   const { loc } = useTranslation();
@@ -12,10 +13,10 @@ export function Faq() {
       </div>
       <div className="faq-grid">
         {t.items.map(({ q, a }) => (
-          <div key={q} className="faq-item">
-            <div className="faq-q">{q}</div>
+          <details key={q} className="faq-item">
+            <summary className="faq-q"><span>{q}</span><Icon name="chevronDown" size={20} color="#B85C00" /></summary>
             <p className="faq-a">{a}</p>
-          </div>
+          </details>
         ))}
       </div>
     </section>

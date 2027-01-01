@@ -10,6 +10,7 @@
   "rewrites": [
     { "source": "/landing", "destination": "/" },
     { "source": "/landing/", "destination": "/" },
+    { "source": "/landing/organisateurs", "destination": "/organisateurs.html" },
     { "source": "/landing/:path+", "destination": "/:path+" }
   ]
 }

@@ -52,36 +52,33 @@ export function Communities() {
           <p className="lead">{t.lead}</p>
         </div>
 
-        <div className="kinds">
+        <ul className="kind-list">
           {Object.entries(t.kinds).map(([id, k]) => (
-            <div key={id} className="kind-card">
-              <div className="seal"><Icon name={KIND_ICONS[id]} size={22} color="#FFF8E7" /></div>
-              <h3 className="h3">{k.label}</h3>
-              <p>{k.text}</p>
-            </div>
-          ))}
-        </div>
-
-        <h3 className="h3 steps-title">{t.stepsTitle}</h3>
-        <ol className="steps">
-          {t.steps.map((s, i) => (
-            <li key={s.title} className="step">
-              <div className="step-visual"><StepVisual index={i} v={t.visuals} /></div>
-              <div className="step-num">{i + 1}</div>
-              <div className="step-title">{s.title}</div>
-              <p>{s.text}</p>
+            <li key={id}>
+              <div className="seal seal--sm"><Icon name={KIND_ICONS[id]} size={18} color="#FFF8E7" /></div>
+              <div>
+                <h3 className="kind-name">{k.label}</h3>
+                <p>{k.text}</p>
+              </div>
             </li>
           ))}
-        </ol>
+        </ul>
 
-        <div className="notes">
-          <p>{t.noteTicket}</p>
-          <p>{t.noteAge}</p>
-          <a className="more-link" href="#organisateurs">
-            <span>{t.toOrganizers}</span>
-            <Icon name="arrowRight" size={18} color="currentColor" />
-          </a>
-        </div>
+        <details className="more">
+          <summary><span>{t.stepsTitle}</span><Icon name="chevronDown" size={20} color="#B85C00" /></summary>
+          <ol className="steps">
+            {t.steps.map((s, i) => (
+              <li key={s.title} className="step">
+                <div className="step-visual"><StepVisual index={i} v={t.visuals} /></div>
+                <div className="step-num">{i + 1}</div>
+                <div className="step-title">{s.title}</div>
+                <p>{s.text}</p>
+              </li>
+            ))}
+          </ol>
+          <p className="note">{t.noteTicket}</p>
+        </details>
+        <p className="note">{t.noteAge}</p>
       </div>
     </section>
   );

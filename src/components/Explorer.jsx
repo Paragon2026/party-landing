@@ -1,6 +1,6 @@
 import React, { useLayoutEffect, useRef, useState } from 'react';
 import { useTranslation } from '../context/LanguageContext';
-import { Bullets } from './Feature';
+import { Bullets } from './Bullets';
 import { Icon } from './Icons';
 import { PHONE } from '../phone/content';
 import { AppHeader, BottomNav, ExplorerBar } from '../phone/Chrome';

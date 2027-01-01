@@ -1,26 +1,22 @@
-import React, { useEffect } from 'react';
+import React from 'react';
 import { LanguageProvider, useTranslation } from './context/LanguageContext';
+import { usePageMeta } from './usePageMeta';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { Explorer } from './components/Explorer';
+import { TableTabs } from './components/TableTabs';
 import { Communities } from './components/Communities';
-import { Feature } from './components/Feature';
 import { Safety } from './components/Safety';
 import { GmSection } from './components/GmSection';
-import { Organizers } from './components/Organizers';
+import { OrganizersTeaser } from './components/OrganizersTeaser';
 import { Faq } from './components/Faq';
 import { FinalCta } from './components/FinalCta';
 import { Footer } from './components/Footer';
+import { StickyCta } from './components/StickyCta';
 
 function Page() {
-  const { lang, loc } = useTranslation();
-
-  useEffect(() => {
-    document.documentElement.lang = lang;
-    document.title = loc.meta.title;
-    const meta = document.querySelector('meta[name="description"]');
-    if (meta) meta.setAttribute('content', loc.meta.description);
-  }, [lang, loc]);
+  const { loc } = useTranslation();
+  usePageMeta(loc.meta.title, loc.meta.description);
 
   return (
     <div style={{ position: 'relative', overflow: 'hidden' }}>
@@ -30,19 +26,17 @@ function Page() {
         <main>
           <Hero />
           <Explorer />
+          <TableTabs />
           <Communities />
-          <Feature id="planning" screen="planning" copy={loc.planning} />
-          <Feature id="seances" screen="sessions" copy={loc.sessions} flip />
-          <Feature id="rendezvous" screen="meeting" copy={loc.meeting} />
-          <Feature id="salon" screen="chat" copy={loc.chat} flip />
           <Safety />
           <GmSection />
-          <Organizers />
           <Faq />
+          <OrganizersTeaser />
           <FinalCta />
         </main>
         <Footer />
       </div>
+      <StickyCta />
     </div>
   );
 }

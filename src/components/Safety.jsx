@@ -1,7 +1,7 @@
 import React from 'react';
 import { useTranslation } from '../context/LanguageContext';
 import { Icon } from './Icons';
-import { Bullets } from './Feature';
+import { Bullets } from './Bullets';
 
 export function Safety() {
   const { loc } = useTranslation();
