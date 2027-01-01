@@ -18,7 +18,7 @@ export function Organizers() {
         <div className="split org-head">
           <div className="stack section-head section-head--left">
             <div className="eyebrow">{t.eyebrow}</div>
-            <h2 className="h2 h2--lg">{t.title}</h2>
+            <h1 className="h2 h2--lg">{t.title}</h1>
             <p className="lead">{t.lead}</p>
           </div>
           <div className="center">
@@ -31,13 +31,13 @@ export function Organizers() {
             <div key={id} className="kind-card">
               <div className="seal"><Icon name={KIND_ICONS[id]} size={22} color="#FFF8E7" /></div>
               <div className="kind-label">{k.label}</div>
-              <h3 className="h3">{k.title}</h3>
+              <h2 className="h3">{k.title}</h2>
               <p>{k.text}</p>
             </div>
           ))}
         </div>
 
-        <h3 className="h3 steps-title">{t.toolsTitle}</h3>
+        <h2 className="h3 steps-title">{t.toolsTitle}</h2>
         <div className="tools">
           {t.tools.map(([title, text], i) => (
             <div key={title} className="tool">
@@ -52,7 +52,7 @@ export function Organizers() {
 
         <div className="org-cta">
           <div className="stack" style={{ gap: 8 }}>
-            <h3 className="h3">{t.ctaTitle}</h3>
+            <h2 className="h3">{t.ctaTitle}</h2>
             <p className="org-cta-lead">{t.ctaText}</p>
           </div>
           <div className="org-cta-grid">

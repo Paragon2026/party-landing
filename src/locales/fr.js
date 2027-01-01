@@ -30,42 +30,38 @@ export const fr = {
       "games": {
         "eyebrow": "Mode Joueur · Parties",
         "title": "Trouvez votre table",
-        "lead": "Une ligne par table : le jeu, la distance, les places libres. Touchez-la pour tout voir, puis demandez à rejoindre.",
+        "lead": "Le jeu, la distance, les places libres : touchez une table pour tout voir, puis demandez à la rejoindre.",
         "bullets": [
           [
-            "Où, quand, pour qui :",
-            "trois questions dans Filtres. Les tables qui tombent quand vous êtes libre passent en premier."
-          ],
-          [
-            "Les soirées des communautés",
-            "regroupent leurs tables sous leur date."
+            "Vous êtes libre ?",
+            "Ces tables passent en premier."
           ],
           [
             "Une alerte",
-            "vous prévient quand une nouvelle table correspond à votre recherche. Une table complète ? Suivez-la : vous saurez quand une place se libère."
+            "vous prévient des nouvelles tables."
           ],
           [
             "Dernière minute :",
-            "les tables qui cherchent un remplaçant pour une seule séance."
+            "ces tables cherchent un remplaçant."
           ]
         ]
       },
       "communities": {
         "eyebrow": "Mode Joueur · Communautés",
         "title": "Clubs, lieux, événements, serveurs en ligne",
-        "lead": "Vos communautés en tête, puis celles qui sont autour de vous, triées par distance ou par prochain rendez-vous.",
+        "lead": "Vos communautés en tête, puis celles qui sont autour de vous.",
         "bullets": [
           [
             "Rejoignez-les",
-            "en un geste si elles acceptent toutes les demandes, sinon leur équipe valide la vôtre."
+            "en un geste, ou avec l’accord de leur équipe."
           ],
           [
-            "Leurs tables et leur salon :",
-            "certaines tables sont réservées aux membres, et le salon sert à discuter entre deux soirées."
+            "Leur salon",
+            "sert à discuter entre deux soirées."
           ],
           [
             "« J’y serai » :",
-            "dites à quelles soirées vous venez, et à quelle heure."
+            "dites à quelles soirées vous venez."
           ]
         ]
       }
@@ -73,19 +69,19 @@ export const fr = {
     "gm": {
       "eyebrow": "Mode MJ · Proposer",
       "title": "Où jouerez-vous ?",
-      "lead": "Proposer une table commence par cette question : une table libre, ou chez une communauté, à l’un de ses rendez-vous si vous le voulez.",
+      "lead": "Une table libre, ou chez une communauté : tout part de cette question.",
       "bullets": [
         [
-          "Table libre :",
-          "chez vous, en ligne ou dans le lieu de votre choix. Chez vous, les joueurs voient un cercle déplacé au hasard, jamais votre adresse."
+          "Chez vous ?",
+          "Les joueurs ne voient jamais votre adresse."
         ],
         [
-          "Chez une communauté :",
-          "pas encore membre ? Rejoignez-la sans quitter l’écran."
+          "Chez une communauté ?",
+          "Rejoignez-la sans changer d’écran."
         ],
         [
-          "Sur un rendez-vous,",
-          "le lieu et l’horaire viennent de la soirée, et la table est réservée à ses membres."
+          "À l’une de ses soirées ?",
+          "Lieu et horaire sont déjà remplis."
         ]
       ]
     }
@@ -93,30 +89,30 @@ export const fr = {
   "communities": {
     "eyebrow": "Communautés",
     "title": "Là où le jeu de rôle se passe déjà",
-    "lead": "Party ne remplace pas votre club, votre bar ou votre convention : il les remplit de tables. Les communautés sont sur la carte, leurs soirées dans Explorer, leurs tables dans l’app.",
+    "lead": "Party ne remplace pas votre club, votre bar ou votre convention : il les remplit de tables.",
     "kinds": {
       "association": {
         "label": "Club",
-        "text": "L’asso de la ville, le club étudiant, le groupe qui joue chaque semaine : ses soirées, ses membres, son salon."
+        "text": "Ses soirées, ses membres et son salon."
       },
       "venue": {
         "label": "Lieu",
-        "text": "Bar à jeux, boutique, ludothèque : son pin sur la carte, ses horaires, et les soirées qu’il accueille."
+        "text": "Bar à jeux, boutique, ludothèque : ses horaires et ses soirées."
       },
       "event": {
         "label": "Événement",
-        "text": "Convention, festival : ses dates, ses tables réservées aux participants, ses clubs et lieux partenaires."
+        "text": "Convention, festival : ses dates, ses tables pour les participants."
       },
       "online": {
         "label": "En ligne",
-        "text": "Un serveur Discord ou un autre réseau : ses tables en ligne, et son lien d’invitation en guise d’adresse."
+        "text": "Serveur Discord ou autre réseau : ses tables en ligne."
       }
     },
-    "stepsTitle": "À la convention, en quatre temps",
+    "stepsTitle": "Comment ça se passe à une convention ?",
     "steps": [
       {
         "title": "Rejoignez l’événement",
-        "text": "Depuis Explorer, parmi les soirées ou dans Communautés : en un geste s’il accepte toutes les demandes, sinon son équipe valide la vôtre."
+        "text": "En un geste si l’événement accepte toutes les demandes, sinon son équipe valide la vôtre."
       },
       {
         "title": "Dites quand vous voulez jouer",
@@ -144,63 +140,55 @@ export const fr = {
       "applyMeta": "Validation par le MJ"
     },
     "noteTicket": "Sans compte, la convention et ses rendez-vous restent visibles ; ses tables s’ouvrent à ses participants. Party ne vend pas de billets.",
-    "noteAge": "Rejoindre une communauté et discuter dans son salon : 18 ans et plus.",
-    "toOrganizers": "Vous tenez un club, un lieu ou un événement ? Ajoutez-le, et gérez-le depuis sa page"
+    "noteAge": "Rejoindre une communauté et discuter dans son salon : 18 ans et plus."
   },
   "planning": {
-    "eyebrow": "Le planificateur",
     "title": "Fini les sondages sans fin",
-    "lead": "Chacun remplit sa semaine type une fois. Party trouve les créneaux où toute la table est libre et ouvre le vote.",
+    "lead": "Chacun remplit sa semaine type une fois ; Party trouve les créneaux communs et ouvre le vote.",
     "bullets": [
       [
-        "Trois états :",
-        "disponible, flexible, occupé, heure par heure. Vos absences et les créneaux occupés de votre agenda (Google, Apple, Outlook) s’y ajoutent, sans leurs titres."
+        "Votre agenda s’y ajoute :",
+        "Google, Apple, Outlook, sans les titres."
       ],
       [
-        "Toute la table compte :",
-        "le vote attend que chacun ait indiqué ses disponibilités, et un rappel part en un geste."
+        "Personne n’est oublié :",
+        "le vote attend toute la table."
       ],
       [
-        "Un vote, une séance.",
-        "Le créneau retenu bloque la case dans les disponibilités de chacun, et rejoint l’agenda du téléphone."
+        "Le créneau retenu",
+        "rejoint l’agenda de votre téléphone."
       ]
     ]
   },
   "sessions": {
-    "eyebrow": "Chaque séance",
     "title": "Qui vient ? Toute la table le sait",
-    "lead": "Pour chaque date, chaque joueur dit s’il sera là. Le MJ voit d’un coup d’œil qui vient, et la table aussi.",
+    "lead": "Pour chaque date, chaque joueur dit en un geste s’il sera là.",
     "bullets": [
       [
-        "« Je serai là » ou « Je ne pourrai pas » :",
-        "un geste par date, et le compte des réponses pour toute la table."
-      ],
-      [
         "Une date bouge ?",
-        "Le MJ déplace ou annule une séance, avec un mot : chaque joueur est prévenu."
+        "Chaque joueur est prévenu."
       ],
       [
-        "Un rappel la veille,",
-        "puis le résumé à compléter."
+        "La veille,",
+        "un rappel part à toute la table."
       ],
       [
         "Il manque quelqu’un ?",
-        "Le MJ cherche un remplaçant pour cette séance seulement : ceux qui suivent la table sont prévenus d’abord, puis la date s’affiche dans Explorer."
+        "Le MJ cherche un remplaçant."
       ]
     ]
   },
   "meeting": {
-    "eyebrow": "Se retrouver en vrai",
     "title": "Un point de rendez-vous équitable",
-    "lead": "Party calcule le milieu du groupe à partir des lieux déclarés, puis propose les bars à jeux, cafés et clubs autour. Le groupe vote.",
+    "lead": "Party calcule le milieu du groupe et propose les bars à jeux, cafés et clubs autour ; le groupe vote.",
     "bullets": [
       [
-        "Des centaines de communautés",
-        "déjà placées sur la carte, avec leurs jours de réunion."
+        "Votre adresse reste privée :",
+        "seul le point médian est partagé."
       ],
       [
-        "Les adresses restent privées :",
-        "seul le point médian est partagé, jamais votre domicile."
+        "Des centaines de communautés",
+        "sont déjà sur la carte."
       ],
       [
         "Le lieu retenu",
@@ -209,40 +197,35 @@ export const fr = {
     ]
   },
   "chat": {
-    "eyebrow": "Votre table a son salon",
     "title": "Parlez avant, pendant, après",
-    "lead": "Chaque table a sa discussion, sa planification et son résumé de séance, écrit à plusieurs.",
+    "lead": "Chaque table a sa discussion, sa planification et son résumé de séance.",
     "bullets": [
       [
-        "Chat de la table",
-        "avec le sondage de créneau et le vote du lieu intégrés."
+        "Les votes",
+        "du créneau et du lieu sont dans la discussion."
       ],
       [
-        "Un résumé écrit ensemble :",
-        "toute la table le complète en direct, puis le MJ le grave. Plus de « on en était où ? »."
-      ],
-      [
-        "Demande anonyme au MJ",
-        "pour ajouter une ligne ou un voile, sans que la table le sache."
+        "Le résumé",
+        "s’écrit à plusieurs, puis le MJ le grave."
       ]
     ]
   },
   "safety": {
     "eyebrow": "Avant de postuler",
     "title": "Les thèmes sont annoncés, les limites garanties",
-    "lead": "Sur chaque fiche, le MJ indique ce que la partie peut aborder et ce qu’il garantit hors de la table. Vous tenez votre propre liste de lignes et de voiles : les parties qui en touchent une sont masquées, et Explorer vous dit combien.",
+    "lead": "Le MJ annonce ce que la partie peut aborder et ce qu’il garantit hors de la table.",
     "bullets": [
       [
-        "Filtre déclaratif :",
-        "aucune lecture entre les lignes, seulement ce que le MJ a annoncé."
+        "Les parties qui touchent vos limites",
+        "sont masquées."
       ],
       [
-        "Demande de limite anonyme :",
-        "le MJ accepte ou refuse, la table n’en sait rien."
+        "Une demande anonyme au MJ :",
+        "la table n’en sait rien."
       ],
       [
         "Jamais d’adresse :",
-        "une partie chez un particulier s’affiche comme un cercle déplacé au hasard."
+        "juste un cercle, déplacé au hasard."
       ]
     ],
     "cardTitle": "Les Cryptes de Vaudrac",
@@ -261,18 +244,18 @@ export const fr = {
   "gm": {
     "eyebrow": "Pour les MJ",
     "title": "Changez de mode d’un geste",
-    "lead": "Le même compte, deux façons d’utiliser Party : Joueur pour trouver une table, MJ pour proposer et mener les vôtres. Chaque mode a ses onglets, ses messages et son thème.",
+    "lead": "Le même compte pour jouer et pour mener : chaque mode a ses onglets et ses messages.",
     "modes": [
       "Joueur",
       "MJ"
     ],
     "modesTitle": "Un compte, deux modes",
-    "modesText": "Vos tables de joueur et celles que vous menez restent séparées. Une communauté, elle, se gère depuis sa page.",
-    "tablesTitle": "Des tables sur les soirées et les conventions",
-    "tablesText": "Rattachez une table à une soirée ou à une convention : elle devient réservée à ses membres, qui sont prévenus. La présence heure par heure vous dit quand ils seront là.",
+    "modesText": "Vos tables de joueur et celles que vous menez restent séparées.",
+    "tablesTitle": "Des tables aux soirées et aux conventions",
+    "tablesText": "Rattachée à une soirée, votre table est réservée à ses membres, qui sont prévenus. Vous voyez à quelles heures ils seront là.",
     "presenceLabel": "Présence · ven. 6 nov. · jusqu’à 14 en même temps",
     "pageTitle": "Votre page de MJ",
-    "pageText": "Si vous le voulez, les membres qui ouvrent votre profil voient les tables que vous menez et avez menées, et les avis de vos joueurs. Jamais le lieu d’une table.",
+    "pageText": "Si vous le voulez, les membres y voient vos tables et les avis de vos joueurs. Jamais le lieu d’une table.",
     "pageCard": {
       "name": "Elena",
       "role": "Comme MJ",
@@ -287,7 +270,7 @@ export const fr = {
   "organizers": {
     "eyebrow": "Pour les organisateurs",
     "title": "Votre communauté, pleine de tables",
-    "lead": "Clubs, bars à jeux, boutiques, conventions, serveurs en ligne : votre communauté a sa page dans l’app. Vos membres y trouvent l’accueil, le salon et la liste des membres ; votre équipe, en plus, l’onglet Gérer. Vous gardez vos habitudes et votre Discord.",
+    "lead": "Votre communauté a sa page dans l’app : un accueil, un salon, la liste des membres, et l’onglet Gérer pour votre équipe. Vous gardez vos habitudes et votre Discord.",
     "kinds": {
       "association": {
         "label": "Club",
@@ -352,7 +335,15 @@ export const fr = {
     "claimText": "Elle est peut-être déjà sur la carte, parmi des centaines de fiches. Ouvrez la sienne et touchez « C’est ma communauté ». Une question ? Écrivez-nous.",
     "claimCta": "Écrire à l’équipe Party",
     "contact": "contact@findyour.party",
-    "ageNote": "Gérer une communauté : 18 ans et plus."
+    "ageNote": "Gérer une communauté : 18 ans et plus.",
+    "metaTitle": "Party pour les organisateurs — Votre communauté, pleine de tables",
+    "metaDescription": "Club, bar à jeux, boutique, convention ou serveur en ligne : votre communauté a sa page dans Party, avec ses soirées, ses membres et ses tables de jeu de rôle.",
+    "back": "Découvrir Party",
+    "teaser": {
+      "title": "Vous tenez un club, un bar ou une convention ?",
+      "text": "Votre communauté a sa page dans l’app : vos soirées, vos membres, vos tables.",
+      "cta": "La page des organisateurs"
+    }
   },
   "faq": {
     "eyebrow": "FAQ",
@@ -404,5 +395,17 @@ export const fr = {
     "guidelines": "Règles de la communauté",
     "deletion": "Supprimer son compte",
     "copyright": "© 2026 Party"
+  },
+  "sticky": "Télécharger sur Google Play",
+  "table": {
+    "eyebrow": "Votre table",
+    "title": "De la date au résumé, tout est au même endroit",
+    "tabsLabel": "Ce que Party fait pour votre table",
+    "tabs": {
+      "planning": "Dates",
+      "sessions": "Présences",
+      "meeting": "Lieu",
+      "chat": "Salon"
+    }
   }
 };

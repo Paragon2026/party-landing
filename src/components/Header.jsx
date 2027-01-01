@@ -1,8 +1,9 @@
 import React from 'react';
 import { useTranslation } from '../context/LanguageContext';
+import { ORGANIZERS_URL } from '../links';
 import { Logo } from './Logo';
 
-function LanguageSwitcher() {
+export function LanguageSwitcher() {
   const { lang, setLanguage } = useTranslation();
   return (
     <div className="lang" role="group" aria-label="Langue / Language">
@@ -19,7 +20,7 @@ export function Header() {
     ['#planning', loc.nav.planning],
     ['#communautes', loc.nav.communities],
     ['#mj', loc.nav.gm],
-    ['#organisateurs', loc.nav.organizers],
+    [ORGANIZERS_URL, loc.nav.organizers],
     ['#faq', loc.nav.faq],
   ];
   return (

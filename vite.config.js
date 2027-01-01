@@ -6,4 +6,6 @@ import react from '@vitejs/plugin-react';
 export default defineConfig({
   base: '/landing/',
   plugins: [react()],
+  // organisateurs.html: /landing/organisateurs, the organisers' own page
+  build: { rollupOptions: { input: ['index.html', 'organisateurs.html'] } },
 });
